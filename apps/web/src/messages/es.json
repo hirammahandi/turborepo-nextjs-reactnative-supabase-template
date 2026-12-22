@@ -1,0 +1,80 @@
+{
+  "global": {
+    "title": "Trazo · Tareas",
+    "brand": "Trazo",
+    "loading": "Cargando…",
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "retry": "Volver a intentarlo",
+    "unexpectedError": "No ha podido abrir esta página. Vuelva a intentarlo.",
+    "unavailable": "No puede acceder en este momento. Compruebe la configuración de la aplicación.",
+    "formErrors": {
+      "invalidEmail": "Introduzca un correo válido.",
+      "invalidPassword": "Introduzca al menos 8 caracteres.",
+      "invalidTitle": "Introduzca un título de entre 1 y 160 caracteres."
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Inicie <em>sesión</em>",
+      "description": "Acceda a su lista de tareas.",
+      "submit": "Iniciar sesión",
+      "pending": "Iniciando sesión…",
+      "question": "¿No tiene cuenta?",
+      "link": "Cree una cuenta"
+    },
+    "register": {
+      "title": "Cree su <em>cuenta</em>",
+      "description": "Introduzca sus datos para empezar.",
+      "submit": "Crear cuenta",
+      "pending": "Creando cuenta…",
+      "question": "¿Ya tiene cuenta?",
+      "link": "Inicie sesión"
+    },
+    "confirmationTitle": "Compruebe su correo",
+    "confirmation": "Abra el enlace que ha recibido para confirmar su cuenta. Después, vuelva a iniciar sesión.",
+    "back": "Volver a iniciar sesión",
+    "email": "Correo electrónico",
+    "emailPlaceholder": "nombre@ejemplo.com",
+    "password": "Contraseña",
+    "passwordPlaceholder": "Mínimo 8 caracteres",
+    "showPassword": "Mostrar contraseña",
+    "hidePassword": "Ocultar contraseña",
+    "logout": "Cerrar sesión",
+    "loggingOut": "Cerrando sesión…",
+    "logoutError": "No pudo cerrar sesión. Vuelva a intentarlo.",
+    "expired": "Ha perdido el acceso. Vuelva a iniciar sesión.",
+    "emailNotConfirmed": "Confirme su correo antes de iniciar sesión.",
+    "loginFailed": "Compruebe su correo y contraseña e inténtelo de nuevo.",
+    "registerFailed": "No pudo crear su cuenta. Revise sus datos e inténtelo de nuevo.",
+    "connectionError": "Compruebe su conexión e inténtelo de nuevo.",
+    "signOutError": "Compruebe su conexión e intente cerrar sesión de nuevo."
+  },
+  "tasks": {
+    "title": "Sus <em>tareas</em>",
+    "progress": "{completed} de {total} completadas",
+    "loading": "Cargando sus tareas…",
+    "pending": "Guardando cambios…",
+    "refresh": "Actualizar",
+    "refreshing": "Actualizando…",
+    "empty": "Su lista está vacía",
+    "emptyHint": "Añada su primera tarea para empezar.",
+    "newTask": "Nueva tarea",
+    "placeholder": "¿Qué desea hacer?",
+    "create": "Añadir tarea",
+    "editTitle": "Editar tarea",
+    "save": "Guardar cambios",
+    "created": "Ha añadido una tarea.",
+    "updated": "Ha guardado los cambios.",
+    "edit": "Editar",
+    "editTask": "Editar «{title}»",
+    "delete": "Eliminar",
+    "deleteTask": "Eliminar «{title}»",
+    "confirm": "¿Desea eliminar esta tarea?",
+    "warning": "No podrá deshacer esta acción.",
+    "complete": "Marcar «{title}» como completada",
+    "reopen": "Marcar «{title}» como pendiente",
+    "unavailable": "Actualice la lista. Esta tarea ya no está disponible.",
+    "operationFailed": "No pudo completar la operación. Inténtelo de nuevo."
+  }
+}

@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #faf8f1;
+  --ink: #142440;
+  --primary: #2548da;
+  --primary-dark: #1833ad;
+  --primary-foreground: #fffefa;
+  --muted-foreground: #596478;
+  --card: #fffefa;
+  --card-foreground: #142440;
+  --border: #b1b8c3;
+  --input: #b1b8c3;
+  --rule: #dcdedb;
+  --wash: #e4eafa;
+  --destructive: #b5233e;
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --popover: var(--card);
+  --popover-foreground: var(--ink);
+  --secondary: var(--wash);
+  --secondary-foreground: var(--ink);
+  --muted: var(--wash);
+  --accent: var(--wash);
+  --accent-foreground: var(--ink);
+  --ring: var(--primary);
+  --radius: 0.75rem;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-primary: var(--primary);
+  --color-primary-dark: var(--primary-dark);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-rule: var(--rule);
+  --color-wash: var(--wash);
+  --color-destructive: var(--destructive);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: "Segoe UI", system-ui, sans-serif;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 4px;
+  }
+
+  ::selection {
+    background-color: var(--wash);
+    color: var(--ink);
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .headline {
+    @apply font-serif text-[clamp(2.8rem,5.2vw,4.6rem)] leading-[1.06] tracking-[-0.055em] text-balance;
+  }
+
+  .headline em {
+    @apply text-primary;
+  }
+
+  .text-link {
+    @apply font-semibold text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary;
+  }
+}

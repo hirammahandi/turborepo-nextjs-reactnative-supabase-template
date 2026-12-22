@@ -1,0 +1,28 @@
+{
+  "$schema": "https://turborepo.dev/schema.json",
+  "ui": "tui",
+  "tasks": {
+    "db:start": { "cache": false },
+    "db:stop": { "cache": false },
+    "db:env": { "dependsOn": ["@repo/supabase#db:start"], "cache": false },
+    "db:reset": { "dependsOn": ["@repo/supabase#db:start"], "cache": false },
+    "db:migrate": { "dependsOn": ["@repo/supabase#db:start"], "cache": false },
+    "db:lint": { "dependsOn": ["@repo/supabase#db:start"], "cache": false },
+    "db:types": { "dependsOn": ["@repo/supabase#db:start"], "cache": false },
+    "db:check": { "dependsOn": ["@repo/supabase#db:start"], "cache": false },
+    "dev": {
+      "cache": false,
+      "persistent": true,
+      "passThroughEnv": ["NEXT_PUBLIC_*", "EXPO_PUBLIC_*"]
+    },
+    "build": {
+      "dependsOn": ["^build"],
+      "inputs": ["$TURBO_DEFAULT$", ".env*"],
+      "env": ["NEXT_PUBLIC_*", "EXPO_PUBLIC_*"],
+      "outputs": [".next/**", "!.next/cache/**", "dist/**"]
+    },
+    "typecheck": {
+      "dependsOn": ["^typecheck"]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@repo/types",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "7.1.2"
+  },
+  "exports": {
+    "./database": "./src/database.types.ts"
+  }
+}

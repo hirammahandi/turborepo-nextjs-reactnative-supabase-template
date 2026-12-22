@@ -1,0 +1,17 @@
+{
+  "name": "@repo/supabase",
+  "private": true,
+  "scripts": {
+    "db:start": "node src/local.mjs start",
+    "db:stop": "supabase stop --workdir ..",
+    "db:reset": "supabase db reset --local --workdir ..",
+    "db:migrate": "supabase migration up --local --workdir ..",
+    "db:lint": "supabase db lint --local --schema public --fail-on warning --workdir ..",
+    "db:types": "node src/local.mjs types",
+    "db:check": "node src/local.mjs check",
+    "db:env": "node src/local.mjs env"
+  },
+  "devDependencies": {
+    "supabase": "2.122.1"
+  }
+}

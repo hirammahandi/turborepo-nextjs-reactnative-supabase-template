@@ -1,0 +1,13 @@
+packages:
+  - apps/*
+  - packages/*
+  - supabase
+allowBuilds:
+  "@parcel/watcher": true
+  "@swc/core": true
+  "@tailwindcss/oxide": true
+  esbuild: true
+  sharp: true
+  unrs-resolver: true
+overrides:
+  lightningcss: 1.30.1
